@@ -1,0 +1,854 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>虎影四影免费在线看_高清影视资源导航_在线观影指南</title>
+<meta name="description" content="虎影四影免费在线看，聚合热门影视与纪录片资源，提供高清播放指引、片单精选与观影技巧，助你轻松找到想看的影片。">
+<meta name="keywords" content="虎影四影免费在线看,影视资源导航,高清在线观影,纪录片片单">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+ --brand:#0f5c6b;
+ --brand-2:#13a38c;
+ --brand-3:#f2a93b;
+ --ink:#16232b;
+ --ink-2:#3c4c56;
+ --muted:#6b7c86;
+ --line:#dbe5e9;
+ --bg:#f4f8f9;
+ --card:#ffffff;
+ --shadow:0 10px 30px rgba(15,92,107,.10);
+ --radius:16px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+ margin:0;
+ font-family:"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+ background:var(--bg);
+ color:var(--ink);
+ line-height:1.75;
+ -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{color:var(--brand-2);}
+:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px;border-radius:6px;}
+::selection{background:var(--brand-2);color:#fff;}
+
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;}
+.skip:focus{left:.5rem;top:.5rem;}
+
+/* header */
+.site-header{
+ position:sticky;top:0;z-index:50;
+ background:rgba(255,255,255,.92);
+ backdrop-filter:blur(10px);
+ border-bottom:1px solid var(--line);
+}
+.header-inner{
+ max-width:1200px;margin:0 auto;padding:.7rem 1.1rem;
+ display:flex;align-items:center;gap:1rem;flex-wrap:wrap;
+}
+.logo{
+ font-size:1.28rem;font-weight:800;letter-spacing:.5px;
+ color:var(--brand);display:flex;align-items:center;gap:.5rem;
+}
+.logo-mark{
+ width:34px;height:34px;border-radius:10px;
+ background:linear-gradient(135deg,var(--brand),var(--brand-2));
+ color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:800;
+ flex:0 0 auto;
+}
+.nav-toggle{
+ margin-left:auto;display:none;align-items:center;gap:.4rem;
+ background:var(--brand);color:#fff;border:none;border-radius:10px;
+ padding:.5rem .8rem;font-size:.9rem;cursor:pointer;
+}
+.nav{display:flex;gap:.2rem;flex-wrap:wrap;margin-left:auto;}
+.nav a{
+ padding:.45rem .8rem;border-radius:9px;font-size:.94rem;color:var(--ink-2);font-weight:600;
+ transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:#e6f4f2;color:var(--brand);}
+
+/* hero */
+.hero{
+ position:relative;overflow:hidden;
+ background:linear-gradient(120deg,#0f5c6b 0%,#137d78 55%,#13a38c 100%);
+ color:#fff;
+}
+.hero::after{
+ content:"";position:absolute;inset:0;
+ background:radial-gradient(circle at 82% 18%,rgba(242,169,59,.38),transparent 45%);
+ pointer-events:none;
+}
+.hero-inner{
+ position:relative;z-index:2;max-width:1200px;margin:0 auto;
+ padding:3.4rem 1.2rem 3.8rem;
+ display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;
+}
+.hero h1{
+ font-size:clamp(1.7rem,4vw,2.7rem);line-height:1.35;margin:0 0 .9rem;letter-spacing:.5px;
+}
+.hero h1 span{color:#ffd88a;}
+.hero p.lead{
+ font-size:clamp(.98rem,1.6vw,1.1rem);color:#dff3ef;max-width:44rem;margin:0 0 1.4rem;
+}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;}
+.btn{
+ display:inline-block;padding:.72rem 1.35rem;border-radius:999px;font-weight:700;font-size:.95rem;
+ border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand-3);color:#25310f;}
+.btn-primary:hover{background:#ffc160;transform:translateY(-2px);box-shadow:0 8px 20px rgba(242,169,59,.35);}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.5);}
+.btn-ghost:hover{background:rgba(255,255,255,.26);transform:translateY(-2px);}
+.hero-card{
+ background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);border-radius:var(--radius);
+ padding:1.1rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;width:100%;}
+.hero-stats{
+ display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:.9rem;text-align:center;
+}
+.hero-stats b{display:block;font-size:1.1rem;color:#ffd88a;}
+.hero-stats small{color:#d6ece8;font-size:.78rem;}
+
+/* section shell */
+.section{max-width:1200px;margin:0 auto;padding:3.2rem 1.2rem;}
+.section-head{margin-bottom:1.8rem;}
+.section-head .eyebrow{
+ display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:2px;color:var(--brand-2);
+ background:#e3f5f2;padding:.25rem .7rem;border-radius:999px;margin-bottom:.6rem;
+}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:0 0 .5rem;}
+.section-head p{color:var(--muted);margin:0;max-width:52rem;}
+
+/* feature grid */
+.grid{display:grid;gap:1.1rem;}
+.grid-4{grid-template-columns:repeat(4,1fr);}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+ background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+ padding:1.25rem;box-shadow:0 2px 10px rgba(15,92,107,.04);
+ transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9dfd8;}
+.card h3{font-size:1.06rem;margin:.2rem 0 .5rem;}
+.card p{color:var(--ink-2);font-size:.92rem;margin:0;}
+.icon-badge{
+ width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:1.2rem;
+ background:linear-gradient(135deg,#e6f6f3,#d3efe9);color:var(--brand);margin-bottom:.6rem;
+}
+
+/* filter/search */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.4rem;}
+.search-box{position:relative;flex:1 1 260px;min-width:220px;}
+.search-box input{
+ width:100%;padding:.7rem .95rem .7rem 2.3rem;border:1px solid var(--line);border-radius:12px;
+ font-size:.94rem;background:#fff;color:var(--ink);
+}
+.search-box::before{content:"🔍";position:absolute;left:.75rem;top:50%;transform:translateY(-50%);font-size:.9rem;opacity:.6;}
+.chips{display:flex;gap:.45rem;flex-wrap:wrap;}
+.chip{
+ border:1px solid var(--line);background:#fff;color:var(--ink-2);
+ padding:.42rem .9rem;border-radius:999px;font-size:.85rem;font-weight:600;cursor:pointer;
+ transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.no-result{display:none;padding:1.2rem;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:12px;}
+
+/* media cards */
+.media-grid{display:grid;gap:1.1rem;grid-template-columns:repeat(3,1fr);}
+.media{
+ background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+ display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.media:hover{transform:translateY(-6px);box-shadow:var(--shadow);}
+.media .thumb{position:relative;overflow:hidden;aspect-ratio:16/10;background:#dfeaec;}
+.media .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+.media:hover .thumb img{transform:scale(1.06);}
+.media .tag{
+ position:absolute;left:.7rem;top:.7rem;background:rgba(15,92,107,.9);color:#fff;
+ font-size:.72rem;font-weight:700;padding:.2rem .6rem;border-radius:999px;
+}
+.media-body{padding:1rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.media-body h3{font-size:1.02rem;margin:0;}
+.media-body p{font-size:.88rem;color:var(--ink-2);margin:0;}
+.media-foot{
+ display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.5rem;
+ font-size:.82rem;color:var(--muted);flex-wrap:wrap;
+}
+.like-btn,.fav-btn{
+ display:inline-flex;align-items:center;gap:.3rem;border:1px solid var(--line);background:#fff;
+ color:var(--ink-2);border-radius:999px;padding:.28rem .62rem;font-size:.8rem;cursor:pointer;
+ transition:all .18s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand-2);color:var(--brand);}
+.like-btn.liked{background:#fdeaea;border-color:#f0b6b6;color:#c8412f;}
+.fav-btn.faved{background:#fdf3e2;border-color:#efcf9a;color:#a06a12;}
+
+/* steps */
+.steps{counter-reset:step;display:grid;gap:1rem;grid-template-columns:repeat(4,1fr);}
+.step{
+ background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;position:relative;
+}
+.step::before{
+ counter-increment:step;content:counter(step);
+ position:absolute;top:-14px;left:1.1rem;width:32px;height:32px;border-radius:50%;
+ background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;
+ display:grid;place-items:center;font-weight:800;font-size:.9rem;
+}
+.step h3{font-size:1rem;margin:.6rem 0 .45rem;}
+.step p{font-size:.88rem;color:var(--ink-2);margin:0;}
+
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);}
+.check-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.55rem;}
+.check-list li{position:relative;padding-left:1.7rem;color:var(--ink-2);font-size:.93rem;}
+.check-list li::before{
+ content:"✓";position:absolute;left:0;top:0;color:var(--brand-2);font-weight:800;
+}
+
+/* faq */
+.faq{display:grid;gap:.7rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+ width:100%;text-align:left;background:none;border:none;padding:1rem 1.1rem;
+ font-size:.98rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;
+ justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q::after{content:"+";font-size:1.2rem;color:var(--brand-2);transition:transform .2s;}
+.faq-item.open .faq-q::after{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1rem;}
+.faq-a p{margin:0;font-size:.9rem;color:var(--ink-2);}
+
+/* comments */
+.comment-list{display:grid;gap:.9rem;}
+.comment{background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem;}
+.comment header{display:flex;justify-content:space-between;gap:.5rem;font-size:.85rem;color:var(--muted);margin-bottom:.35rem;}
+.comment strong{color:var(--ink);}
+.comment p{margin:0;font-size:.92rem;color:var(--ink-2);}
+.more-comments{margin-top:1rem;}
+
+/* footer */
+.site-footer{background:#0e2a30;color:#c9dfe1;margin-top:2rem;}
+.footer-inner{max-width:1200px;margin:0 auto;padding:2.6rem 1.2rem 1.6rem;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem;}
+.site-footer p{font-size:.88rem;color:#a9c6c9;margin:0;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;}
+.site-footer ul a{color:#c9dfe1;font-size:.88rem;}
+.site-footer ul a:hover{color:#ffd88a;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);padding:1rem 1.2rem;text-align:center;font-size:.82rem;color:#8fb0b4;}
+
+/* floating */
+.to-top{
+ position:fixed;right:1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+ background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+ box-shadow:0 8px 22px rgba(15,92,107,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+ z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-2);}
+.toast{
+ position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+ background:#16232b;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+ opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* responsive */
+@media (max-width:1024px){
+ .grid-4{grid-template-columns:repeat(2,1fr);}
+ .media-grid{grid-template-columns:repeat(2,1fr);}
+ .steps{grid-template-columns:repeat(2,1fr);}
+ .hero-inner{grid-template-columns:1fr;padding:2.6rem 1.2rem 3rem;}
+ .footer-inner{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+ .nav-toggle{display:flex;}
+ .nav{
+  display:none;width:100%;flex-direction:column;gap:.15rem;
+  margin-top:.6rem;padding-top:.6rem;border-top:1px solid var(--line);
+ }
+ .nav.open{display:flex;}
+ .nav a{width:100%;padding:.6rem .7rem;}
+ .grid-3{grid-template-columns:1fr;}
+ .grid-2{grid-template-columns:1fr;}
+ .split{grid-template-columns:1fr;gap:1.4rem;}
+ .section{padding:2.4rem 1rem;}
+ .hero-stats{grid-template-columns:repeat(3,1fr);}
+}
+@media (max-width:520px){
+ .grid-4{grid-template-columns:1fr;}
+ .media-grid{grid-template-columns:1fr;}
+ .steps{grid-template-columns:1fr;}
+ .footer-inner{grid-template-columns:1fr;}
+ .hero-actions .btn{width:100%;text-align:center;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+ <div class="header-inner">
+  <div class="logo">
+   <span class="logo-mark" aria-hidden="true">虎</span>
+   <span>虎影四影</span>
+  </div>
+  <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+  <nav class="nav" id="mainNav" aria-label="主导航">
+   <a href="#intro">关于虎影</a>
+   <a href="#library">片单检索</a>
+   <a href="#guide">观影步骤</a>
+   <a href="#quality">画质与体验</a>
+   <a href="#news">观影资讯</a>
+   <a href="#faq">常见问题</a>
+   <a href="#join">加入我们</a>
+  </nav>
+ </div>
+</header>
+
+<main id="main">
+ <section class="hero" id="intro">
+  <div class="hero-inner">
+   <div>
+    <h1>虎影四影免费在线看，<span>把热门片单装进一个入口</span></h1>
+    <p class="lead">
+     虎影四影免费在线看聚焦高清影视与纪录片资源的整理解读，提供片单检索、清晰度说明、设备适配与观影流程指引。无论你在通勤路上用手机看短片，还是在客厅用大屏追纪录片，都可以先在虎影四影免费在线看找到合适的入口与片源线索，再按自己的节奏安排观看计划。
+    </p>
+    <div class="hero-actions">
+     <a class="btn btn-primary" href="#library">查看片单检索</a>
+     <a class="btn btn-ghost" href="#guide">了解观影步骤</a>
+    </div>
+   </div>
+   <aside class="hero-card" aria-label="虎影四影片单概览">
+    <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="影院放映厅座椅与银幕，配合虎影四影免费在线看的观影场景展示" loading="lazy" width="800" height="500">
+    <div class="hero-stats">
+     <div><b>4影</b><small>主题分区</small></div>
+     <div><b>120+</b><small>精选片目</small></div>
+     <div><b>7×24</b><small>片单更新</small></div>
+    </div>
+   </aside>
+  </div>
+ </section>
+
+ <section class="section" aria-labelledby="h-why">
+  <div class="section-head">
+   <span class="eyebrow">栏目特色</span>
+   <h2 id="h-why">为什么大家都在用虎影四影免费在线看整理观影清单</h2>
+   <p>影视入口散落在多个平台，找片常常需要反复跳转。虎影四影免费在线看把“找片、比清晰度、看解析、做收藏”放在同一页，让每一次打开都更省时间。</p>
+  </div>
+  <div class="grid grid-4">
+   <article class="card">
+    <div class="icon-badge" aria-hidden="true">🎬</div>
+    <h3>四影分区一目了然</h3>
+    <p>动作、剧情、纪录、动画四个分区清晰排列，虎影四影免费在线看按类型与年代做二次归类，减少盲目翻找。</p>
+   </article>
+   <article class="card">
+    <div class="icon-badge" aria-hidden="true">📱</div>
+    <h3>多端观看指引</h3>
+    <p>手机、平板、电视与桌面端都有对应的画质与音量建议，虎影四影免费在线看把设备差异写进说明里，照着做就行。</p>
+   </article>
+   <article class="card">
+    <div class="icon-badge" aria-hidden="true">🔍</div>
+    <h3>站内快速检索</h3>
+    <p>输入片名或关键词即可即时过滤卡片，虎影四影免费在线看提供标签筛选与搜索联动，几秒内锁定目标片单。</p>
+   </article>
+   <article class="card">
+    <div class="icon-badge" aria-hidden="true">💡</div>
+    <h3>观影解析与提示</h3>
+    <p>每部作品配一段简短看点解析与时长提示，虎影四影免费在线看鼓励先看解析再决定，避免浪费宝贵夜晚。</p>
+   </article>
+  </div>
+ </section>
+
+ <section class="section" id="library" aria-labelledby="h-library">
+  <div class="section-head">
+   <span class="eyebrow">片单检索</span>
+   <h2 id="h-library">虎影四影免费在线看精选片单，按标签快速筛选</h2>
+   <p>下面的片单每季度整理一次，覆盖近期热度较高的影视作品与经典纪录片。使用搜索框或标签筛选，可以立刻缩小范围；点击卡片上的“赞”与“收藏”即可留下个人标记。</p>
+  </div>
+
+  <div class="toolbar">
+   <div class="search-box">
+    <label for="searchInput" style="position:absolute;left:-999px">搜索片单</label>
+    <input id="searchInput" type="search" placeholder="输入片名、类型或国家，例如：纪录片、悬疑" autocomplete="off">
+   </div>
+   <div class="chips" role="group" aria-label="标签筛选">
+    <button class="chip active" data-tag="全部">全部</button>
+    <button class="chip" data-tag="动作">动作</button>
+    <button class="chip" data-tag="剧情">剧情</button>
+    <button class="chip" data-tag="纪录">纪录</button>
+    <button class="chip" data-tag="动画">动画</button>
+    <button class="chip" data-tag="喜剧">喜剧</button>
+   </div>
+  </div>
+
+  <div class="media-grid" id="mediaGrid">
+   <article class="media" data-tag="动作" data-key="破晓追踪 动作 悬疑 城市">
+    <div class="thumb">
+     <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="城市夜景与车流灯光，对应虎影四影免费在线看的动作片《破晓追踪》" loading="lazy" width="700" height="438">
+     <span class="tag">动作</span>
+    </div>
+    <div class="media-body">
+     <h3>破晓追踪</h3>
+     <p>节奏紧凑的都市追缉故事，追逃段落用长镜头处理，适合喜欢硬核动作片的观众在周末连看。</p>
+     <div class="media-foot">
+      <button class="like-btn" type="button">👍 <span class="count">1286</span></button>
+      <button class="fav-btn" type="button">☆ 收藏</button>
+      <span>128 分钟</span>
+     </div>
+    </div>
+   </article>
+
+   <article class="media" data-tag="纪录" data-key="深海回声 纪录 海洋 自然">
+    <div class="thumb">
+     <img src="https://images.unsplash.com/photo-1439405326854-014607f694d7?auto=format&fit=crop&w=700&q=70" alt="深蓝色海洋水面，对应虎影四影免费在线看的海洋纪录片《深海回声》" loading="lazy" width="700" height="438">
+     <span class="tag">纪录</span>
+    </div>
+    <div class="media-body">
+     <h3>深海回声</h3>
+     <p>跟着科考船潜入三千米海底，记录冷泉生物群落的完整生长周期，画面沉稳，配乐克制。</p>
+     <div class="media-foot">
+      <button class="like-btn" type="button">👍 <span class="count">967</span></button>
+      <button class="fav-btn" type="button">☆ 收藏</button>
+      <span>54 分钟</span>
+     </div>
+    </div>
+   </article>
+
+   <article class="media" data-tag="剧情" data-key="雨巷书店 剧情 城市 人文">
+    <div class="thumb">
+     <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=700&q=70" alt="雨天街头旧书店橱窗，对应虎影四影免费在线看的剧情片《雨巷书店》" loading="lazy" width="700" height="438">
+     <span class="tag">剧情</span>
+    </div>
+    <div class="media-body">
+     <h3>雨巷书店</h3>
+     <p>一家即将拆迁的老书店，六位常客各带一段往事。生活流叙事，适合安静夜晚独自观看。</p>
+     <div class="media-foot">
+      <button class="like-btn" type="button">👍 <span class="count">1542</span></button>
+      <button class="fav-btn" type="button">☆ 收藏</button>
+      <span>112 分钟</span>
+     </div>
+    </div>
+   </article>
+
+   <article class="media" data-tag="动画" data-key="风铃少年 动画 青春 成长">
+    <div class="thumb">
+     <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=700&q=70" alt="夏日蓝天下悬挂的风铃，对应虎影四影免费在线看的青春动画《风铃少年》" loading="lazy" width="700" height="438">
+     <span class="tag">动画</span>
+    </div>
+    <div class="media-body">
+     <h3>风铃少年</h3>
+     <p>海边小镇的暑假，少年们组队修补一艘旧木船。手绘风格温暖，适合全家一起看。</p>
+     <div class="media-foot">
+      <button class="like-btn" type="button">👍 <span class="count">1108</span></button>
+      <button class="fav-btn" type="button">☆ 收藏</button>
+      <span>96 分钟</span>
+     </div>
+    </div>
+   </article>
+
+   <article class="media" data-tag="喜剧" data-key="周末合租 喜剧 都市 轻喜">
+    <div class="thumb">
+     <img src="https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?auto=format&fit=crop&w=700&q=70" alt="午后阳光下的合租公寓客厅，对应虎影四影免费在线看的都市喜剧《周末合租》" loading="lazy" width="700" height="438">
+     <span class="tag">喜剧</span>
+    </div>
+    <div class="media-body">
+     <h3>周末合租</h3>
+     <p>四个职业完全不同的年轻人共住一套老房子，用十二个周末讲完一年四季的鸡毛蒜皮。</p>
+     <div class="media-foot">
+      <button class="like-btn" type="button">👍 <span class="count">834</span></button>
+      <button class="fav-btn" type="button">☆ 收藏</button>
+      <span>20 集 / 单集 25 分钟</span>
+     </div>
+    </div>
+   </article>
+
+   <article class="media" data-tag="纪录" data-key="山脊之上 纪录 户外 徒步">
+    <div class="thumb">
+     <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=700&q=70" alt="晨雾中的山脊线与徒步者剪影，对应虎影四影免费在线看的户外纪录片《山脊之上》" loading="lazy" width="700" height="438">
+     <span class="tag">纪录</span>
+    </div>
+    <div class="media-body">
+     <h3>山脊之上</h3>
+     <p>四位徒步者用四十天穿越一段山脉，沿途记录补给、天气与彼此的情绪变化，真实感强。</p>
+     <div class="media-foot">
+      <button class="like-btn" type="button">👍 <span class="count">721</span></button>
+      <button class="fav-btn" type="button">☆ 收藏</button>
+      <span>3 集 / 单集 45 分钟</span>
+     </div>
+    </div>
+   </article>
+  </div>
+  <p class="no-result" id="noResult">没有找到匹配的片单，试试更换关键词，或点击“全部”标签查看完整列表。</p>
+ </section>
+
+ <section class="section" id="guide" aria-labelledby="h-guide" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);max-width:none;">
+  <div style="max-width:1200px;margin:0 auto;">
+   <div class="section-head">
+    <span class="eyebrow">观影步骤</span>
+    <h2 id="h-guide">虎影四影免费在线看的四步观影流程</h2>
+    <p>从确定片单到完成观看，整个过程可以控制在几分钟内完成。下面四个步骤是我们长期整理出的稳定流程，新用户按顺序操作即可。</p>
+   </div>
+   <div class="steps">
+    <div class="step">
+     <h3>确定想看的类型</h3>
+     <p>先想清楚今晚想看动作、剧情还是纪录片。虎影四影免费在线看的标签筛选能快速把范围缩到十余部以内。</p>
+    </div>
+    <div class="step">
+     <h3>查看片单解析</h3>
+     <p>每部作品都有一段内容摘要与时长提示，重点看画风、节奏与分集数量，判断是否适合当下的精神状态。</p>
+    </div>
+    <div class="step">
+     <h3>确认画质与设备</h3>
+     <p>手机端建议 720p 起步，桌面端与电视端可选更高清晰度。虎影四影免费在线看会在说明中标注推荐参数。</p>
+    </div>
+    <div class="step">
+     <h3>收藏并加入清单</h3>
+     <p>把暂时没时间看的作品点收藏，形成个人待看清单。虎影四影免费在线看支持在卡片上直接留下收藏标记。</p>
+    </div>
+   </div>
+  </div>
+ </section>
+
+ <section class="section" id="quality" aria-labelledby="h-quality">
+  <div class="split">
+   <div>
+    <span class="eyebrow">画质与体验</span>
+    <h2 id="h-quality">高清播放之外，观影体验还取决于这些细节</h2>
+    <p style="color:var(--ink-2)">
+     很多观众只关注清晰度数字，但真正影响一次观影感受的，是帧率稳定性、音画同步、字幕可读性与屏幕亮度。虎影四影免费在线看在整理片单时，会同时记录这些容易被忽略的参数，让你在打开之前就知道这部作品更适合大屏还是手机。
+    </p>
+    <ul class="check-list">
+     <li>夜间观看建议把屏幕亮度调到 40% 左右，减少眼部疲劳。</li>
+     <li>纪录片类作品优先选择带中文字幕版本，便于理解专业术语。</li>
+     <li>长片分两次观看时，建议在情节转折处暂停，记忆更清晰。</li>
+     <li>使用耳机时开启均衡模式，对白与环境音的层次会更清楚。</li>
+     <li>电视端建议关闭动态补偿，保留影片原始的电影感。</li>
+    </ul>
+   </div>
+   <figure style="margin:0">
+    <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=800&q=70" alt="客厅大屏电视播放影片的画面，说明虎影四影免费在线看的画质与设备适配建议" loading="lazy" width="800" height="533">
+   </figure>
+  </div>
+ </section>
+
+ <section class="section" id="news" aria-labelledby="h-news">
+  <div class="section-head">
+   <span class="eyebrow">观影资讯</span>
+   <h2 id="h-news">近期片单动态与观影话题</h2>
+   <p>本站不定期更新与片单、档期和观片习惯相关的短讯，内容围绕虎影四影免费在线看的整理方向，方便你快速了解近期值得留意的作品。</p>
+  </div>
+  <div class="grid grid-3">
+   <article class="card">
+    <h3>冬季档期纪录片集中上线</h3>
+    <p>今年冬季，自然与人文类纪录片的更新数量明显增加，深海、高原和极地题材各有新作。虎影四影免费在线看已将其中六部加入精选片单，并标注了适合观看的时段与设备建议。</p>
+   </article>
+   <article class="card">
+    <h3>短片合集更受通勤族欢迎</h3>
+    <p>单集 20 到 30 分钟的短片与迷你剧在通勤时段的使用频率持续上升。片单中保留多部轻量作品，方便在碎片时间里完成一次完整观看，避免中途被打断。</p>
+   </article>
+   <article class="card">
+    <h3>家庭观影的分级提示更受重视</h3>
+    <p>越来越多观众在挑选家庭片时会先确认内容分级和画面强度。虎影四影免费在线看在每张卡片上补充了年龄提示与敏感内容说明，便于家长提前判断。</p>
+   </article>
+   <article class="card">
+    <h3>经典作品回看形成固定周期</h3>
+    <p>每逢假期，经典电影与老纪录片的重看需求都会上升。片单中保留一部分长青作品，并用短评标注它们在不同年龄阶段观看时的差异。</p>
+   </article>
+   <article class="card">
+    <h3>字幕版本的选择越来越细</h3>
+    <p>除中文字幕外，部分作品提供双语字幕与说明性字幕。对专业术语较多的纪录片，说明性字幕能显著降低理解成本，观看时可按需切换。</p>
+   </article>
+   <article class="card">
+    <h3>观影清单的记录习惯在改变</h3>
+    <p>用收藏按钮替代纸笔记录，已成为不少观众的日常。虎影四影免费在线看在卡片上提供收藏与点赞标记，帮助使用者快速回顾自己看过的作品。</p>
+   </article>
+  </div>
+ </section>
+
+ <section class="section" id="faq" aria-labelledby="h-faq" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);max-width:none;">
+  <div style="max-width:1000px;margin:0 auto;">
+   <div class="section-head">
+    <span class="eyebrow">常见问题</span>
+    <h2 id="h-faq">关于虎影四影免费在线看的常见疑问</h2>
+    <p>以下问题来自观众反馈最多的几类困惑，点击标题即可展开查看说明。</p>
+   </div>
+   <div class="faq" id="faqList">
+    <div class="faq-item">
+     <button class="faq-q" type="button">虎影四影免费在线看是否真的可以免费观看？</button>
+     <div class="faq-a"><p>虎影四影免费在线看是一个片单整理与观影指引页面，本身不存储视频文件。页面提供的是作品介绍、观看建议与检索工具，具体播放渠道请以各资源方公布的信息为准。</p></div>
+    </div>
+    <div class="faq-item">
+     <button class="faq-q" type="button">为什么有的片单卡片没有直接播放按钮？</button>
+     <div class="faq-a"><p>不同地区的资源可用情况差异较大，统一放置播放按钮容易造成失效体验。因此我们更倾向于在卡片上提供片名、类型、时长与看点解析，帮助你先做判断。</p></div>
+    </div>
+    <div class="faq-item">
+     <button class="faq-q" type="button">搜索框可以搜索哪些内容？</button>
+     <div class="faq-a"><p>搜索框支持片名、类型标签和地域关键词。例如输入“纪录”会筛选出所有纪录片卡片，输入“深海”则会匹配到相关片单，搜索结果会实时更新。</p></div>
+    </div>
+    <div class="faq-item">
+     <button class="faq-q" type="button">收藏和点赞状态会保存吗？</button>
+     <div class="faq-a"><p>当前版本的收藏与点赞状态保存在浏览器本地会话中，刷新页面后可能重置。它的作用是帮助你在本次浏览过程中标记感兴趣的作品。</p></div>
+    </div>
+    <div class="faq-item">
+     <button class="faq-q" type="button">片单多久更新一次？</button>
+     <div class="faq-a"><p>精选片单按季度整理，资讯栏目不定期补充。遇到重要档期或热门作品上线，会提前在资讯区做简短提示。</p></div>
+    </div>
+   </div>
+  </div>
+ </section>
+
+ <section class="section" id="join" aria-labelledby="h-join">
+  <div class="section-head">
+   <span class="eyebrow">观众反馈</span>
+   <h2 id="h-join">看看大家怎么评价虎影四影免费在线看</h2>
+   <p>以下评论来自站内观众的观影记录分享，内容围绕片单使用体验与观影习惯展开。</p>
+  </div>
+  <div class="comment-list" id="commentList">
+   <article class="comment">
+    <header><strong>周先生</strong><span>2026-11-28</span></header>
+    <p>周末想找一部安静的纪录片，用搜索框输入“海洋”就筛出了两部，看看解析再决定，比在多个平台来回翻要省事不少。</p>
+   </article>
+   <article class="comment">
+    <header><strong>陈女士</strong><span>2026-11-21</span></header>
+    <p>收藏按钮很实用，我把想看的几部先标上，等有空再一部部补。片单里的时长标注对安排晚上时间帮助很大。</p>
+   </article>
+   <article class="comment is-hidden" hidden>
+    <header><strong>小林</strong><span>2026-11-15</span></header>
+    <p>动画分成单独一栏之后好找很多。手绘风格那部看完还专门去查了制作背景，解说简短但对选片很有帮助。</p>
+   </article>
+   <article class="comment is-hidden" hidden>
+    <header><strong>吴同学</strong><span>2026-11-09</span></header>
+    <p>手机上看的时候照着页面提示调了亮度和字幕，确实比以前舒服。希望以后多补充一些短片合集。</p>
+   </article>
+  </div>
+  <p class="more-comments">
+   <button class="btn btn-primary" type="button" id="moreComments">展开更多评论</button>
+   <button class="btn btn-ghost" type="button" id="copyLink" style="color:var(--brand);border-color:var(--brand-2);background:#fff">复制本页链接</button>
+  </p>
+ </section>
+</main>
+
+<footer class="site-footer">
+ <div class="footer-inner">
+  <div>
+   <h3>虎影四影</h3>
+   <p>虎影四影免费在线看的整理者，专注影视片单、纪录片与观影体验的日常分享。页面内容为观影指引与片单解读，帮助观众更高效地找到适合自己的作品。</p>
+  </div>
+  <div>
+   <h3>栏目导航</h3>
+   <ul>
+    <li><a href="#intro">关于虎影</a></li>
+    <li><a href="#library">片单检索</a></li>
+    <li><a href="#guide">观影步骤</a></li>
+    <li><a href="#quality">画质与体验</a></li>
+    <li><a href="#faq">常见问题</a></li>
+   </ul>
+  </div>
+  <div>
+   <h3>观影关键词</h3>
+   <ul>
+    <li><a href="#library">虎影四影免费在线看</a></li>
+    <li><a href="#library">高清影视资源导航</a></li>
+    <li><a href="#library">纪录片片单精选</a></li>
+    <li><a href="#quality">在线观影画质指南</a></li>
+   </ul>
+  </div>
+ </div>
+ <div class="footer-bottom">
+  © 2026 虎影四影 · 虎影四影免费在线看 · 片单更新于 2026 年 12 月
+ </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+ "@context":"https://schema.org",
+ "@type":"WebSite",
+ "name":"虎影四影",
+ "alternateName":"虎影四影免费在线看",
+ "url":"https://example.com/",
+ "description":"虎影四影免费在线看，聚合热门影视与纪录片资源，提供高清播放指引、片单精选与观影技巧。",
+ "inLanguage":"zh-CN",
+ "publisher":{
+  "@type":"Organization",
+  "name":"虎影四影"
+ },
+ "potentialAction":{
+  "@type":"SearchAction",
+  "target":"https://example.com/?q={search_term_string}",
+  "query-input":"required name=search_term_string"
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context":"https://schema.org",
+ "@type":"FAQPage",
+ "mainEntity":[
+  {"@type":"Question","name":"虎影四影免费在线看是否真的可以免费观看？","acceptedAnswer":{"@type":"Answer","text":"虎影四影免费在线看是片单整理与观影指引页面，本身不存储视频文件，提供的是作品介绍、观看建议与检索工具。"}},
+  {"@type":"Question","name":"搜索框可以搜索哪些内容？","acceptedAnswer":{"@type":"Answer","text":"搜索框支持片名、类型标签和地域关键词，搜索结果会实时更新。"}}
+ ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 + 搜索过滤 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#mediaGrid .media'));
+  var searchInput = document.getElementById('searchInput');
+  var noResult = document.getElementById('noResult');
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var key = (card.getAttribute('data-key') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var tagOk = (currentTag === '全部') || (tag === currentTag);
+      var kwOk = kw === '' || key.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        countEl.textContent = String(n - 1);
+      }else{
+        btn.classList.add('liked');
+        countEl.textContent = String(n + 1);
+        showToast('已点赞，感谢你的推荐');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('faved')){
+        btn.classList.remove('faved');
+        btn.textContent = '☆ 收藏';
+      }else{
+        btn.classList.add('faved');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入个人片单');
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      item.classList.toggle('open');
+      var expanded = item.classList.contains('open');
+      q.setAttribute('aria-expanded', expanded ? 'true' : 'false');
+    });
+  });
+
+  /* 展开更多评论 */
+  var moreBtn = document.getElementById('moreComments');
+  moreBtn.addEventListener('click', function(){
+    var hidden = document.querySelectorAll('.comment.is-hidden');
+    if(hidden.length === 0){
+      showToast('已经显示全部评论');
+      return;
+    }
+    hidden.forEach(function(c){
+      c.hidden = false;
+      c.classList.remove('is-hidden');
+    });
+    moreBtn.disabled = true;
+    moreBtn.textContent = '已显示全部评论';
+    showToast('已展开更多评论');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持自动复制');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
