@@ -1,0 +1,829 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>from妈妈_妈妈的手作礼物品牌_手作礼物定制灵感</title>
+<meta name="description" content="from妈妈是专注妈妈手工礼物的品牌，提供手作礼物定制、亲子手作礼盒与妈妈寄语文创，用真实的手艺与温度连接每一份亲情。">
+<meta name="keywords" content="from妈妈,手作礼物,妈妈手作,礼物定制,亲子手作">
+<meta name="author" content="from妈妈">
+<meta property="og:title" content="from妈妈_妈妈的手作礼物品牌_手作礼物定制灵感">
+<meta property="og:description" content="from妈妈专注妈妈手工礼物，手作礼物定制、亲子手作礼盒与妈妈寄语文创，让亲情有真切的载体。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#c96a4a;
+  --brand-deep:#9c4a2f;
+  --brand-soft:#f5e4dc;
+  --accent:#3d6f6a;
+  --accent-soft:#e1eeec;
+  --ink:#2a2724;
+  --ink-2:#57504a;
+  --line:#e7ddd6;
+  --bg:#fbf8f5;
+  --white:#ffffff;
+  --shadow:0 10px 30px rgba(42,39,36,.08);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:clamp(15px,.95rem + .18vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;letter-spacing:.01em}
+h2{font-size:clamp(1.5rem,1.1rem + 1.4vw,2.15rem)}
+h3{font-size:clamp(1.1rem,.95rem + .6vw,1.35rem)}
+p{margin:0 0 1em}
+.container{width:min(1180px,92vw);margin-inline:auto}
+.section{padding:clamp(48px,7vw,88px) 0}
+.section-head{max-width:760px;margin-bottom:clamp(24px,3vw,40px)}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--brand-deep);background:var(--brand-soft);padding:.35em .9em;border-radius:999px;margin-bottom:.8em;
+}
+.lead{color:var(--ink-2);font-size:1.05em}
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:60;background:rgba(251,248,245,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:.85rem 0}
+.logo{
+  font-weight:800;font-size:1.3rem;letter-spacing:.02em;color:var(--brand-deep);
+  display:flex;align-items:center;gap:.45rem;
+}
+.logo-mark{
+  width:30px;height:30px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-deep));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:700;
+}
+.nav-toggle{
+  display:none;background:var(--white);border:1px solid var(--line);border-radius:10px;
+  width:44px;height:42px;cursor:pointer;color:var(--ink);font-size:1.1rem;
+}
+.nav-toggle:hover{border-color:var(--brand);color:var(--brand-deep)}
+.nav{display:flex;align-items:center;gap:.2rem}
+.nav a{
+  padding:.5rem .85rem;border-radius:10px;font-size:.95rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);outline:none}
+.nav a:focus-visible{box-shadow:0 0 0 2px var(--brand)}
+.nav a.active{background:var(--brand);color:#fff}
+/* 首屏 */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,var(--brand-soft) 0%,#fdf6f1 45%,var(--accent-soft) 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,4vw,56px);
+  align-items:center;padding:clamp(48px,6vw,86px) 0;
+}
+.hero h1{font-size:clamp(1.9rem,1.3rem + 2.6vw,3.1rem);font-weight:800;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:var(--brand-deep)}
+.hero .lead{max-width:36em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;cursor:pointer;border:0;
+  font:inherit;font-weight:600;padding:.8rem 1.5rem;border-radius:999px;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--brand-deep);color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover{background:var(--brand);transform:translateY(-2px)}
+.btn-ghost{background:var(--white);color:var(--brand-deep);border:1px solid var(--line)}
+.btn-ghost:hover{border-color:var(--brand);background:#fff}
+.btn:focus-visible{outline:none;box-shadow:0 0 0 3px rgba(201,106,74,.4)}
+.hero-figure{
+  border-radius:24px;overflow:hidden;box-shadow:var(--shadow);border:1px solid rgba(255,255,255,.7);
+  transform:rotate(.6deg);
+}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.8rem;
+  border-top:1px dashed var(--line);padding-top:1.2rem;
+}
+.hero-stats strong{display:block;font-size:1.5rem;color:var(--brand-deep)}
+.hero-stats span{font-size:.85rem;color:var(--ink-2)}
+/* 内容网格 */
+.grid{display:grid;gap:clamp(16px,2vw,24px)}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(18px,2.2vw,26px);transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#e3d2c8}
+.card h3{margin-bottom:.35em;color:var(--brand-deep)}
+.card p{color:var(--ink-2);margin-bottom:0;font-size:.96em}
+.card .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--accent-soft);color:var(--accent);font-size:1.2rem;margin-bottom:.9rem;
+}
+/* 手作故事 */
+.story-wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,48px);align-items:center}
+.story-img{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.quote-list{list-style:none;margin:1.2rem 0 0;padding:0}
+.quote-list li{
+  background:var(--white);border-left:3px solid var(--brand);border-radius:0 12px 12px 0;
+  padding:.85rem 1rem;margin-bottom:.7rem;color:var(--ink-2);
+}
+/* 列表/时间线 */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:11px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.timeline li{position:relative;padding:0 0 1.6rem 2.4rem}
+.timeline li::before{
+  content:"";position:absolute;left:4px;top:.55rem;width:16px;height:16px;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 4px var(--brand-soft);
+}
+.timeline h3{margin-bottom:.25em;font-size:1.05rem;color:var(--brand-deep)}
+.timeline p{margin:0;color:var(--ink-2);font-size:.95em}
+/* 图片卡 */
+.media-card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s;
+}
+.media-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.media-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.media-body{padding:clamp(16px,2vw,22px);display:flex;flex-direction:column;flex:1}
+.media-body h3{font-size:1.05rem;color:var(--brand-deep)}
+.media-body p{color:var(--ink-2);font-size:.93em;flex:1}
+.tag{display:inline-block;font-size:.75rem;letter-spacing:.05em;color:var(--accent);background:var(--accent-soft);border-radius:999px;padding:.2em .75em;margin-bottom:.6rem}
+.meta{font-size:.82rem;color:#8a8078}
+/* 筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.2rem}
+.chip{
+  background:var(--white);border:1px solid var(--line);border-radius:999px;padding:.45rem 1rem;
+  cursor:pointer;font:inherit;font-size:.9rem;color:var(--ink-2);transition:background .2s,color .2s,border-color .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand-deep);color:#fff;border-color:var(--brand-deep)}
+.chip:focus-visible{outline:none;box-shadow:0 0 0 2px rgba(201,106,74,.4)}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;background:var(--white);border:1px solid var(--line);
+  border-radius:999px;padding:.45rem .9rem;margin-left:auto;min-width:200px;
+}
+.search-box input{border:0;background:transparent;font:inherit;outline:none;width:100%;color:var(--ink)}
+.search-box:focus-within{border-color:var(--brand);box-shadow:0 0 0 2px rgba(201,106,74,.15)}
+.empty{
+  padding:2.5rem 1rem;text-align:center;color:var(--ink-2);background:var(--white);
+  border:1px dashed var(--line);border-radius:var(--radius);
+}
+/* 评价 */
+.review{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(18px,2.2vw,24px)}
+.review p{font-size:.96em;color:var(--ink-2)}
+.reviewer{display:flex;align-items:center;gap:.7rem;margin-bottom:.9rem}
+.avatar{width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;display:grid;place-items:center;font-weight:700;flex:0 0 auto}
+/* 操作按钮 */
+.actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;cursor:pointer;font:inherit;font-size:.88rem;
+  background:var(--white);border:1px solid var(--line);border-radius:999px;padding:.4rem .9rem;
+  color:var(--ink-2);transition:all .18s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-deep)}
+.act:focus-visible{outline:none;box-shadow:0 0 0 2px rgba(201,106,74,.4)}
+.act.liked{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep)}
+.act.saved{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+/* FAQ */
+.faq-item{background:var(--white);border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font:inherit;font-weight:600;color:var(--ink);
+  padding:1rem 1.2rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand-deep)}
+.faq-q:focus-visible{outline:none;box-shadow:inset 0 0 0 2px rgba(201,106,74,.35)}
+.faq-q span{transition:transform .2s;color:var(--brand);flex:0 0 auto}
+.faq-item.open .faq-q span{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-a p{margin:.2rem 0 1rem;color:var(--ink-2);font-size:.95em}
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand));color:#fff;
+  border-radius:24px;padding:clamp(32px,5vw,60px);text-align:center;box-shadow:var(--shadow);
+}
+.cta h2{color:#fff}
+.cta p{color:rgba(255,255,255,.9);max-width:44em;margin-inline:auto}
+.cta .btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.5)}
+.cta .btn-ghost:hover{background:#fff;color:var(--brand-deep)}
+/* 页脚 */
+.site-footer{background:#2a2724;color:#d9d1ca;padding:clamp(36px,5vw,56px) 0 1.5rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.9rem}
+.site-footer a{color:#c9c0b8;font-size:.92rem;transition:color .2s}
+.site-footer a:hover{color:var(--brand-soft)}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+.footer-bottom{
+  border-top:1px solid #3b3631;margin-top:2rem;padding-top:1.2rem;
+  display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;font-size:.82rem;color:#9a9089;
+}
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:18px;bottom:18px;z-index:70;width:46px;height:46px;border-radius:50%;
+  background:var(--brand-deep);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand)}
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);z-index:120;
+  background:#2a2724;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+/* 响应式 */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .hero-grid{grid-template-columns:1fr;gap:28px}
+  .hero-figure{transform:none}
+  .story-wrap{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:var(--white);flex-direction:column;
+    align-items:stretch;gap:0;padding:.5rem 4vw 1rem;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.8rem .6rem;border-radius:8px}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr;gap:.6rem}
+  .search-box{margin-left:0;width:100%}
+  .filter-bar{gap:.4rem}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="from妈妈 首页">
+      <span class="logo-mark" aria-hidden="true">妈</span>from妈妈
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#brand">品牌故事</a>
+      <a href="#craft">手作系列</a>
+      <a href="#works">作品赏鉴</a>
+      <a href="#review">妈妈的口碑</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">手作礼物 · 亲情载体</span>
+        <h1>from妈妈：把<em>妈妈的手艺</em>做成一份能收进心里的礼物</h1>
+        <p class="lead">我们相信，一份礼物的分量，从来不在价格，而在它被做成时的耐心。from妈妈专注妈妈手工礼物，从缝制的布艺到压花的书签，从亲子手作礼盒到妈妈寄语文创，让那些说不出口的牵挂，变成可以被捧在手心的东西。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览手作作品</a>
+          <a class="btn btn-ghost" href="#craft">了解手作系列</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>128 位</strong><span>签约妈妈手作人</span></div>
+          <div><strong>9 大</strong><span>手作礼物品类</span></div>
+          <div><strong>4.9 分</strong><span>来自 3200+ 份真实回信</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=900&q=70" width="900" height="640" alt="from妈妈手作礼物：暖色桌面上摆着手工缝制的布艺小物与手写卡片" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="brand">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">关于 from妈妈</span>
+        <h2>一个从妈妈的针线盒里长出来的品牌</h2>
+        <p class="lead">from妈妈不是一家卖成品的店，而是一群妈妈手作人的共同招牌。她们有的在城郊租了一间十平米的工作室，有的就在自家餐桌旁开工；她们的手艺来自外婆教的针脚、来自给孩子改衣服时练出的分寸，也来自想把一份心意认真做完的执念。</p>
+      </div>
+
+      <div class="story-wrap">
+        <div>
+          <p>品牌最初的物件，是一条手缝的婴儿安抚巾。那是一位妈妈把旧床单洗净、剪裁，用最普通的平针缝了整整两个晚上。她在卡片上写：“不知道你会不会记得，但我想让你知道，有人为你熬过夜。”后来，这条安抚巾被送给了十几位新手妈妈，每一份都附着一张不一样的卡片。</p>
+          <p>from妈妈把这件小事做成了坚持。我们给每一位手作人保留署名权，每一件妈妈手作礼物都会附带手写寄语卡；我们不做流水线，也不追求一年上新几十款，而是让一件作品在被反复修补、反复确认之后，才真正离开工作室。</p>
+          <ul class="quote-list">
+            <li>“手作允许不完美，但不允许不认真。”——布艺手作人 阿绥</li>
+            <li>“礼物的意义，是让收到的人知道，自己被惦记着。”——纸艺手作人 林姨</li>
+            <li>“给孩子做的，我敢给自己孩子用。”——织物手作人 小满</li>
+          </ul>
+        </div>
+        <figure class="story-img">
+          <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=900&q=70" width="900" height="700" alt="from妈妈手作人工作台：针线、棉布与正在缝制的亲子手作礼物" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="craft" style="background:var(--white);border-block:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">手作系列</span>
+        <h2>九大品类，覆盖礼物定制最常见的场景</h2>
+        <p class="lead">无论是想给孩子一件留着长大的纪念，还是想在母亲节、生日、毕业季送出一份有心意的手作礼物，from妈妈都准备了可以按需定制的系列，支持刻字、选色与手写寄语。</p>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">🧵</div>
+          <h3>名字布艺与入园礼物</h3>
+          <p>为宝宝缝制绣名安抚巾、便携小包与午睡枕套，把名字绣在最贴身的地方，缓解入园分离焦虑。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">✉️</div>
+          <h3>妈妈寄语手写卡</h3>
+          <p>由手作人代写或由你提供原文，配以压花纸与蜡封，是手作礼物定制中最轻也最重的一件。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🧶</div>
+          <h3>毛线钩织保暖礼</h3>
+          <p>围脖、杯套、护腕，均为小批量钩织，可挑选羊毛或棉线，适合秋冬会员回礼与长辈关怀。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🌿</div>
+          <h3>植物压花与干花书签</h3>
+          <p>收集当季花叶，压制后装入亚克力或木片，是毕业季与教师节最受欢迎的妈妈手作小礼。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🎁</div>
+          <h3>亲子手作礼盒</h3>
+          <p>内含材料包与图文步骤，让母子共同完成一件作品，做出来的礼物往往比买来的更被珍惜。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🍯</div>
+          <h3>厨房味的手作小食</h3>
+          <p>蜂蜜柚子茶、桂花糖渍与手工曲奇，全部由妈妈们按家庭配方制作，标注生产日期与保存方式。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🪡</div>
+          <h3>旧衣改造纪念物</h3>
+          <p>把旧婴儿服、旧校服缝成拼布靠垫或钥匙扣，让舍不得丢的记忆换一种方式留在家里。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">📒</div>
+          <h3>手作笔记本与装帧</h3>
+          <p>线装本配布面封套，可定制内页寄语，适合作为成长记录本与亲子阅读打卡本。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🪔</div>
+          <h3>节令手作礼与年节伴手</h3>
+          <p>春节、端午、中秋的限定手作组合，从香囊到月饼布包，帮你在节令里把话说得更暖。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="works">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">作品赏鉴</span>
+        <h2>最近的妈妈手作礼物，都在这里</h2>
+        <p class="lead">下面这些作品来自不同城市、不同手艺的妈妈手作人。你可以按品类筛选，也可以直接搜索关键词，找到最贴近你想表达的那一份心意。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="作品筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="布艺" aria-pressed="false">布艺</button>
+        <button class="chip" data-filter="纸艺" aria-pressed="false">纸艺</button>
+        <button class="chip" data-filter="钩织" aria-pressed="false">钩织</button>
+        <button class="chip" data-filter="亲子" aria-pressed="false">亲子</button>
+        <label class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="worksSearch" placeholder="搜索作品、材料或寄语" aria-label="搜索手作作品">
+        </label>
+      </div>
+
+      <div class="grid grid-3" id="worksGrid">
+        <article class="media-card" data-cat="布艺">
+          <img src="https://images.unsplash.com/photo-1600520611035-84157ad9053c?auto=format&fit=crop&w=700&q=70" width="700" height="438" alt="from妈妈布艺作品：绣有孩子名字的棉布安抚巾与缝线细节" loading="lazy">
+          <div class="media-body">
+            <span class="tag">布艺 · 入园礼物</span>
+            <h3>绣名安抚巾「小名」</h3>
+            <p>选用双层水洗棉，边缘包缝加固，正中以手写体绣上孩子的小名。可连续洗涤，越洗越软。</p>
+            <p class="meta">手作人：阿绥 · 苏州</p>
+            <div class="actions">
+              <button class="act like" type="button" data-count="86">👍 <span>86</span></button>
+              <button class="act save" type="button">⭐ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media-card" data-cat="纸艺">
+          <img src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?auto=format&fit=crop&w=700&q=70" width="700" height="438" alt="from妈妈纸艺作品：植物压花书签与手写寄语卡" loading="lazy">
+          <div class="media-body">
+            <span class="tag">纸艺 · 毕业季</span>
+            <h3>压花书签「一页春天」</h3>
+            <p>当季花材压制后封入亚克力，背面手写一句短笺。适合夹进毕业纪念册或教师节贺卡。</p>
+            <p class="meta">手作人：林姨 · 昆明</p>
+            <div class="actions">
+              <button class="act like" type="button" data-count="61">👍 <span>61</span></button>
+              <button class="act save" type="button">⭐ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media-card" data-cat="钩织">
+          <img src="https://images.unsplash.com/photo-1626629363438-f70f7b3f0efe?auto=format&fit=crop&w=700&q=70" width="700" height="438" alt="from妈妈钩织作品：暖色毛线杯套与围脖，针脚细密" loading="lazy">
+          <div class="media-body">
+            <span class="tag">钩织 · 秋冬回礼</span>
+            <h3>钩织杯套「握得住」</h3>
+            <p>棉线双股钩织，杯身加厚防烫，可指定颜色与小图案，常被用作办公室关怀小礼。</p>
+            <p class="meta">手作人：小满 · 合肥</p>
+            <div class="actions">
+              <button class="act like" type="button" data-count="44">👍 <span>44</span></button>
+              <button class="act save" type="button">⭐ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media-card" data-cat="亲子">
+          <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=700&q=70" width="700" height="438" alt="from妈妈亲子手作礼盒：材料包、步骤卡与半成品布偶" loading="lazy">
+          <div class="media-body">
+            <span class="tag">亲子 · 周末共作</span>
+            <h3>亲子手作礼盒「一起缝一只」</h3>
+            <p>内含预裁布片、安全针与图文步骤卡，三岁以上可在成人陪同下完成，成品可作钥匙扣。</p>
+            <p class="meta">手作人：阿绥 · 苏州</p>
+            <div class="actions">
+              <button class="act like" type="button" data-count="133">👍 <span>133</span></button>
+              <button class="act save" type="button">⭐ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media-card" data-cat="布艺">
+          <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=700&q=70" width="700" height="438" alt="from妈妈旧衣改造作品：把旧婴儿服缝成的拼布靠垫" loading="lazy">
+          <div class="media-body">
+            <span class="tag">布艺 · 旧衣改造</span>
+            <h3>拼布靠垫「旧时光」</h3>
+            <p>用旧婴儿服与校服裁成方片拼缝，可保留原衣物上的小图案，是很有分量的生日礼物定制。</p>
+            <p class="meta">手作人：林姨 · 昆明</p>
+            <div class="actions">
+              <button class="act like" type="button" data-count="97">👍 <span>97</span></button>
+              <button class="act save" type="button">⭐ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media-card" data-cat="纸艺">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" width="700" height="438" alt="from妈妈线装笔记本：布面封套与手写内页寄语" loading="lazy">
+          <div class="media-body">
+            <span class="tag">纸艺 · 成长记录</span>
+            <h3>线装成长本「慢慢写」</h3>
+            <p>手工线装、布面封套，内页预留写着日期与身高的小格，适合记录孩子从幼儿园到小学。</p>
+            <p class="meta">手作人：小满 · 合肥</p>
+            <div class="actions">
+              <button class="act like" type="button" data-count="58">👍 <span>58</span></button>
+              <button class="act save" type="button">⭐ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="worksEmpty" hidden>没有找到匹配的作品，换个关键词试试，或者看看「全部」里的手作礼物。</p>
+    </div>
+  </section>
+
+  <section class="section" id="journey" style="background:var(--white);border-block:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">手作进程</span>
+        <h2>一件妈妈手作礼物，是怎样走到你手里的</h2>
+        <p class="lead">从收到需求到送达，我们保留每一道可以被追问的工序，也让妈妈们的劳动被看见。</p>
+      </div>
+      <div class="grid grid-2">
+        <ol class="timeline">
+          <li>
+            <h3>第一步 · 说清心意</h3>
+            <p>你告诉我们礼物送给谁、想说什么、有没有旧衣物或特定颜色，我们据此匹配手作人与材料。</p>
+          </li>
+          <li>
+            <h3>第二步 · 妈妈开工</h3>
+            <p>手作人在自己的工作室完成打样，确认尺寸、针脚与手感，全程可看进度照片。</p>
+          </li>
+          <li>
+            <h3>第三步 · 手写寄语</h3>
+            <p>由你提供原文或请手作人代写，附在作品内侧，成为礼物中最容易被记住的那一行字。</p>
+          </li>
+        </ol>
+        <ol class="timeline">
+          <li>
+            <h3>第四步 · 轻柔包装</h3>
+            <p>使用可降解纸盒与棉纸包裹，不做过度装饰，尽量让第一眼看到的就是作品本身。</p>
+          </li>
+          <li>
+            <h3>第五步 · 附回信卡</h3>
+            <p>每份礼物都附一张空白回信卡，鼓励收到的人写下一句话，再寄回给制作它的妈妈。</p>
+          </li>
+          <li>
+            <h3>第六步 · 可修补承诺</h3>
+            <p>布艺与钩织类作品一年内免费修补，我们希望你送出的手作礼物，能被用得更久一点。</p>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="review">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">妈妈的口碑</span>
+        <h2>来自真实回信的声音</h2>
+        <p class="lead">我们把每一位收礼人的回信都认真读完。下面是从中摘取的片段，也是 from妈妈继续做下去的理由。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="review">
+          <div class="reviewer">
+            <span class="avatar" aria-hidden="true">岚</span>
+            <div><strong>林岚</strong><div class="meta">给孩子的入园礼物</div></div>
+          </div>
+          <p>“绣名安抚巾收到那天，孩子抱着不撒手，说上面有自己的名字。老师也夸针脚细，我自己都没想到一份手作礼物能有这样的效果。”</p>
+        </article>
+        <article class="review">
+          <div class="reviewer">
+            <span class="avatar" aria-hidden="true">乔</span>
+            <div><strong>乔侨</strong><div class="meta">给母亲的生日礼</div></div>
+          </div>
+          <p>“把妈妈年轻时的一件衬衫改成了靠垫，她看完坐在沙发上很久没说话。这份礼物定制比买什么名牌都更合适。”</p>
+        </article>
+        <article class="review">
+          <div class="reviewer">
+            <span class="avatar" aria-hidden="true">宁</span>
+            <div><strong>陈宁</strong><div class="meta">亲子手作礼盒</div></div>
+          </div>
+          <p>“周末和孩子一起缝了一只小布偶，步骤卡写得清楚，孩子的参与感很强。做好之后他说，这是他自己准备的礼物。”</p>
+        </article>
+        <article class="review">
+          <div class="reviewer">
+            <span class="avatar" aria-hidden="true">衡</span>
+            <div><strong>苏衡</strong><div class="meta">教师节小礼</div></div>
+          </div>
+          <p>“压花书签配手写卡，预算不高，但班主任说这是她今年收得最特别的一份，还说要夹进教案里。”</p>
+        </article>
+        <article class="review">
+          <div class="reviewer">
+            <span class="avatar" aria-hidden="true">宜</span>
+            <div><strong>何宜</strong><div class="meta">公司节令回礼</div></div>
+          </div>
+          <p>“给团队订了钩织杯套，颜色可选，包装也素净。同事们的反馈集中在两点：耐看，而且真的用得上。”</p>
+        </article>
+        <article class="review">
+          <div class="reviewer">
+            <span class="avatar" aria-hidden="true">洲</span>
+            <div><strong>方洲</strong><div class="meta">毕业纪念</div></div>
+          </div>
+          <p>“毕业那年从妈妈手作买的本子，六年后翻出来，内页上那行手写的字还在。手作礼物的好处，就是会一直陪着你。”</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" style="background:var(--white);border-block:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于手作礼物定制，你想知道的都在这里</h2>
+      </div>
+
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">手作礼物定制的周期大概是多久？<span aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>常规布艺与纸艺类作品约 7 至 10 个工作日，钩织与旧衣改造因需打样，约 12 至 15 个工作日。若赶上毕业季与年节，建议提前三周下单，并在备注里告知希望送达的日期。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以完全按照我的想法做一份独一无二的礼物吗？<span aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可以。你可以在需求里描述用途、尺寸、颜色与寄语内容，我们会匹配最合适的手作人并给出可行方案。若涉及旧衣物，建议提前寄送并根据衣物状况共同确定成品形式。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">亲子手作礼盒适合多大的孩子？<span aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>三岁以上可在成人陪同下完成缝制类材料包，六岁以上可以独立完成粘贴与压花类作品。所有礼盒均使用圆头安全针，并在步骤卡上标注了需要成人协助的环节。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">手作小食的保质期与运输方式如何？<span aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>蜂蜜柚子茶与糖渍类常温可存 30 至 45 天，曲奇类建议收到后 15 天内食用。全部标注制作日期，采用独立密封包装，并建议签收后尽快冷藏。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如果收到的作品有瑕疵怎么办？<span aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>手作难免有细微差异，但如果出现开线、脱胶或尺寸明显不符的情况，请在签收后 7 天内联系客服，我们会安排返修或重做，布艺与钩织类作品在一年内均提供免费修补。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="cta">
+        <h2>把想说的话，交给 from妈妈做出来</h2>
+        <p>无论是一份入园礼物、一场生日惊喜，还是一封写给母亲的晚到的感谢，欢迎告诉我们你的想法，我们会安排合适的手作人与你沟通细节。</p>
+        <div class="hero-actions" style="justify-content:center">
+          <button class="btn btn-ghost" type="button" id="copyLink">复制本页链接分享</button>
+          <a class="btn btn-primary" href="#works" style="background:#fff;color:var(--brand-deep)">先看看作品</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>from妈妈</h3>
+        <p style="font-size:.9rem;max-width:26em">手作礼物定制与妈妈手作人社区，用真实的手艺与耐心，连接每一份被惦记的亲情。</p>
+      </div>
+      <div>
+        <h3>品牌栏目</h3>
+        <ul>
+          <li><a href="#brand">品牌故事</a></li>
+          <li><a href="#craft">手作系列</a></li>
+          <li><a href="#works">作品赏鉴</a></li>
+          <li><a href="#journey">手作进程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#review">妈妈的口碑</a></li>
+          <li><a href="#contact">合作与咨询</a></li>
+          <li><a href="#works">礼物定制入口</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>邮箱：hello@frommama.example</li>
+          <li>工作时间：周一至周六 9:30–18:30</li>
+          <li>手作人合作：join@frommama.example</li>
+          <li>城市：苏州 · 昆明 · 合肥</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 from妈妈 · 保留所有权利</span>
+      <span>手作礼物 · 妈妈手作 · 礼物定制 · 亲子手作</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "from妈妈",
+      "url": "https://www.frommama.example/",
+      "description": "from妈妈是专注妈妈手工礼物的品牌，提供手作礼物定制、亲子手作礼盒与妈妈寄语文创。",
+      "foundingDate": "2019",
+      "sameAs": ["https://www.frommama.example/"]
+    },
+    {
+      "@type": "WebSite",
+      "name": "from妈妈",
+      "url": "https://www.frommama.example/",
+      "inLanguage": "zh-CN",
+      "description": "妈妈的手作礼物品牌，手作礼物定制灵感与亲子手作礼盒。"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕' : '☰';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰';
+      nav.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  // Toast 工具
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 作品筛选 + 搜索
+  var grid = document.getElementById('worksGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.media-card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var search = document.getElementById('worksSearch');
+  var empty = document.getElementById('worksEmpty');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (search.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = card.textContent.toLowerCase();
+      var catOk = (currentFilter === 'all') || (cat === currentFilter);
+      var kwOk = !kw || text.indexOf(kw) > -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    empty.hidden = visible > 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  search.addEventListener('input', applyFilter);
+
+  // 点赞 + 收藏
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like');
+    if(likeBtn){
+      var base = parseInt(likeBtn.getAttribute('data-count'),10);
+      var liked = likeBtn.classList.toggle('liked');
+      likeBtn.querySelector('span').textContent = liked ? base + 1 : base;
+      return;
+    }
+    var saveBtn = e.target.closest('.save');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.textContent = saved ? '⭐ 已收藏' : '⭐ 收藏';
+      showToast(saved ? '已加入你的收藏' : '已取消收藏');
+    }
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq-item');
+      var ans = item.querySelector('.faq-a');
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      ans.style.maxHeight = open ? ans.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  // 复制链接
+  var copyBtn = document.getElementById('copyLink');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制，去分享吧'); })
+      .catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      showToast('请手动复制地址栏链接');
+    }
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
